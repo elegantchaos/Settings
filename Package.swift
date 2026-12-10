@@ -23,7 +23,7 @@ let package = Package(
   ],
 
   dependencies: [
-    .package(url: "https://github.com/elegantchaos/ChaosTesting.git", from: "1.1.0")
+    .package(url: "https://github.com/elegantchaos/ChaosTesting.git", from: "2.0.0")
   ],
 
   targets: [

@@ -1,13 +1,13 @@
 {
-  "originHash" : "f32bf7239b64ddfc9cfd73ea3ae2df22e59072d0766a9dc1a48a913414f01a4f",
+  "originHash" : "e1847ef50f7e82e116845ecf70afcc403d70ddc617cce5ac39d49f4251c3c281",
   "pins" : [
     {
       "identity" : "chaostesting",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/elegantchaos/ChaosTesting.git",
       "state" : {
-        "revision" : "acf62226583bf35d94537730087a25f95ca8d296",
-        "version" : "1.1.0"
+        "revision" : "52b72bd8c9d8637981098c9ec979900968e981d3",
+        "version" : "2.0.0"
       }
     }
   ],
